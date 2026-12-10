@@ -1,6 +1,6 @@
 {
 	"name": "book-atlas",
-	"version": "0.36.0",
+	"version": "1.0.0",
 	"author": "Bruno Lesieur <bruno.lesieur@gmail.com>",
 	"description": "Exemple de développement de site web Node.js.",
 	"private": false,
@@ -9,21 +9,26 @@
 		"url": "https://github.com/MachinisteWeb/BookAtlas.git"
 	},
 	"scripts": {
-		"start": "node www.lesieur.name.na"
+		"start": "node server.na",
+		"prod": "node www.lesieur.name.na"
 	},
 	"license": "GPL-2.0",
 	"bugs": {
 		"url": "https://github.com/MachinisteWeb/BookAtlas/issues"
 	},
 	"dependencies": {
-		"cookie": "^0.3.1",
-		"node-atlas": "^2.0.8",
-		"socket.io": "^2.4.1",
-		"nodemailer": "^6.1.1",
+		"node-atlas": "3.0.0",
+		"socket.io": "4.8.4",
+		"nodemailer": "10.6.1",
 		"jshashes": "^1.0.7"
 	},
+	"overrides": {
+		"stylus": {
+			"glob": "14.0.6"
+		}
+	},
 	"engines": {
-		"node": ">=0.10.10"
+		"node": "^20.19.0 || ^22.13.0 || >=24.0.0"
 	},
 	"readmeFilename": "README.md"
 }

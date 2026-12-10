@@ -370,9 +370,6 @@
   -moz-user-select: none;
   -ms-user-select: none;
   user-select: none;
-  /* Avoid iOS long-press “image” callout / selection fighting the card flip; keep native vertical scroll in lyrics. */
-  -webkit-touch-callout: none;
-  touch-action: manipulation;
 }
 .cards-viewer:active {
   cursor: grabbing;
@@ -564,9 +561,6 @@
   -webkit-user-drag: none;
   user-drag: none;
   pointer-events: none;
-  -webkit-user-select: none;
-  user-select: none;
-  -webkit-touch-callout: none;
 }
 .cards-viewer--background-back {
   position: absolute;
@@ -591,9 +585,6 @@
   -webkit-user-drag: none;
   user-drag: none;
   pointer-events: none;
-  -webkit-user-select: none;
-  user-select: none;
-  -webkit-touch-callout: none;
 }
 .cards-viewer--title {
   color: #fff;
@@ -709,64 +700,64 @@
   width: 50%;
 }
 .speed-2 .background-image {
-  -webkit-transition: opacity .5s ease;
-  transition: opacity .5s ease;
+  -webkit-transition: opacity 0.5s ease;
+  transition: opacity 0.5s ease;
 }
 .jobs .background-image {
   background-image: url('../media/images/animate-jobs.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .zetetic .background-image {
   background-image: url('../media/images/animate-zetetic.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .about-me .background-image {
   background-image: url('../media/images/animate-about-me.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .bepo .background-image {
   background-image: url('../media/images/animate-bepo.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .websites .background-image {
   background-image: url('../media/images/animate-websites.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .book .background-image {
   background-image: url('../media/images/animate-book.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .nodeatlas .background-image {
   background-image: url('../media/images/animate-nodeatlas.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .games .background-image {
   background-image: url('../media/images/animate-games.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .blog .background-image {
   background-image: url('../media/images/animate-blog.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .contact-me .background-image {
   background-image: url('../media/images/animate-contact-me.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .home .background-image {
   background-image: url('../media/images/animate-home.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .edit-me .background-image {
   background-image: url('../media/images/animate-edit-me.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .offers .background-image {
   background-image: url('../media/images/animate-offers.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .skills .background-image {
   background-image: url('../media/images/animate-skills.jpg');
-  opacity: .5;
+  opacity: 0.5;
 }
 .from-end .background-image {
   opacity: 0;
@@ -1452,7 +1443,7 @@ a:hover {
   z-index: -1;
 }
 .toggle.checkbox label {
-  padding-top: .15em;
+  padding-top: 0.15em;
 }
 .toggle.checkbox .box,
 .toggle.checkbox label {
@@ -1464,8 +1455,8 @@ a:hover {
 .checkbox + label {
   cursor: pointer;
   color: rgba(0, 0, 0, 0.8);
-  -webkit-transition: color .2s ease;
-  transition: color .2s ease;
+  -webkit-transition: color 0.2s ease;
+  transition: color 0.2s ease;
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;
@@ -1505,7 +1496,7 @@ a:hover {
   left: 0;
   content: '';
   background: #fff;
-  border-radius: .25em;
+  border-radius: 0.25em;
   -webkit-transition: background-color 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
   transition: background-color 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
   border: 1px solid #d4d4d5;
@@ -1531,8 +1522,8 @@ a:hover {
   top: 0;
   left: 0;
   border-radius: 500rem;
-  -webkit-transition: background .3s ease 0s,left .3s ease 0s;
-  transition: background .3s ease 0s,left .3s ease 0s;
+  -webkit-transition: background 0.3s ease 0s, left 0.3s ease 0s;
+  transition: background 0.3s ease 0s, left 0.3s ease 0s;
 }
 .checkbox .box:after,
 .checkbox label:after {
@@ -1545,8 +1536,8 @@ a:hover {
   text-align: center;
   opacity: 0;
   color: rgba(0, 0, 0, 0.8);
-  -webkit-transition: all .1s ease;
-  transition: all .1s ease;
+  -webkit-transition: all 0.1s ease;
+  transition: all 0.1s ease;
 }
 .toggle.checkbox input[type=checkbox]:checked ~ .box,
 .toggle.checkbox input[type=checkbox]:checked ~ label,
@@ -1595,7 +1586,7 @@ a:hover {
 .field input:focus {
   color: rgba(0, 0, 0, 0.85);
   border-color: rgba(39, 41, 43, 0.3);
-  border-radius: 0 .2857rem .2857rem 0;
+  border-radius: 0 0.2857rem 0.2857rem 0;
   background: #fff;
   box-shadow: 1px 0 0 0 rgba(39, 41, 43, 0.3) inset;
 }
@@ -1623,11 +1614,11 @@ a:hover {
   outline: 0;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
-  padding: .67861em 1em;
+  padding: 0.67861em 1em;
   background: #fff;
   border: 1px solid rgba(39, 41, 43, 0.15);
   color: rgba(0, 0, 0, 0.8);
-  border-radius: .2857rem;
+  border-radius: 0.2857rem;
   box-shadow: 0 0 transparent inset;
   -webkit-transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
@@ -1650,7 +1641,7 @@ a:hover {
   font-family: Arial;
 }
 .contact--tip--reply {
-  font-size: 1.0rem;
+  font-size: 1rem;
 }
 .field textarea {
   min-height: 200px;
@@ -1736,8 +1727,8 @@ input[type=submit] {
   background-color: #e0e0e0;
   color: rgba(0, 0, 0, 0.6);
   font-family: Regular, 'Helvetica Neue', Arial, Helvetica, sans-serif;
-  margin: 0 .25em 0 0;
-  padding: .78571em 1.5em;
+  margin: 0 0.25em 0 0;
+  padding: 0.78571em 1.5em;
   text-transform: none;
   text-shadow: none;
   font-weight: 700;
@@ -1746,7 +1737,7 @@ input[type=submit] {
   text-align: center;
   text-decoration: none;
   background-image: none;
-  border-radius: .2857rem;
+  border-radius: 0.2857rem;
   box-shadow: 0 0 0 1px transparent inset, 0 0 0 0 rgba(39, 41, 43, 0.15) inset;
   -webkit-tap-highlight-color: transparent;
   -webkit-user-select: none;
@@ -1814,10 +1805,8 @@ input[type=submit]:hover {
   color: transparent!important;
   opacity: 1;
   pointer-events: none;
-  -webkit-transition: all 0s linear,
-						opacity .2s ease;
-  transition: all 0s linear,
-	        			opacity .2s ease;
+  -webkit-transition: all 0s linear, opacity 0.2s ease;
+  transition: all 0s linear, opacity 0.2s ease;
   font-size: 1rem;
   padding: 1.15em 1.5em;
 }
@@ -1849,7 +1838,7 @@ input[type=submit]:hover {
   border-radius: 500rem;
   border-color: #fff transparent transparent;
   border-style: solid;
-  border-width: .2em;
+  border-width: 0.2em;
   box-shadow: 0 0 0 1px transparent;
 }
 @-webkit-keyframes button-spin {
