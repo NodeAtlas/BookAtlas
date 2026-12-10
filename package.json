@@ -1,6 +1,6 @@
 {
 	"name": "book-atlas",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"author": "Bruno Lesieur <bruno.lesieur@gmail.com>",
 	"description": "Exemple de développement de site web Node.js.",
 	"private": false,

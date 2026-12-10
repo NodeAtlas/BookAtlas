@@ -11,8 +11,8 @@
 						<?- eh(common, ['contactMe.content', fc]) ?><br>
 
 						<div class="contact-success">
-							<p><strong>Votre message a bien été envoyé.</strong><br>Je le consulterai dans les plus brefs délais<span class="is-anonyme"> cependant je ne serai pas en mesure de vous répondre car vous ne m'avez pas laissé d'email</span>.</p>
-							<p class="contact-success--back"><strong><a href="">Envoyer un nouveau message</a></strong></p>
+							<?- eh(common, ['contactMe.success.message', fc]) ?>
+							<p class="contact-success--back"><strong><a href=""><?- et(common, ['contactMe.success.again', fc]) ?></a></strong></p>
 						</div>
 						<div class="contact form is-displayed">
 							<div class="contact--detail field">

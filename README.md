@@ -1,6 +1,6 @@
 # BookAtlas #
 
-Version : 1.0.0
+Version : 1.0.1
 
 NodeAtlas : 3.0.0
 
@@ -96,7 +96,7 @@ Vous pouvez voir ce dépôt en fonctionnement à l'adresse : [https://www.lesieu
 
 ## International Version ##
 
-Version: 1.0.0
+Version: 1.0.1
 
 NodeAtlas: 3.0.0
 

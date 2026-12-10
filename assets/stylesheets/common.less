@@ -1111,6 +1111,73 @@ a:hover {
 	opacity: 1;
 }
 
+.home .complete {
+	display: flow-root;
+}
+
+.home .complete .portrait {
+	float: right;
+	width: 96px;
+	max-width: 34%;
+	height: auto;
+	margin: 28px 0 8px 12px;
+	border-radius: 8px;
+	background-color: #fff;
+	box-shadow: 0 0 10px 2px rgb(224, 224, 224);
+	transform-origin: 100% 0;
+	transform: scale(0.84) translate(10px, -8px);
+	transition: transform 0.7s ease;
+}
+
+.sections .section.open .home .complete .portrait {
+	-webkit-animation: portrait-deploy 0.95s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+	        animation: portrait-deploy 0.95s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+}
+
+@-webkit-keyframes portrait-deploy {
+	from {
+		-webkit-transform: scale(0.84) translate(10px, -8px);
+		        transform: scale(0.84) translate(10px, -8px);
+	}
+	to {
+		-webkit-transform: scale(1) translate(0, 0);
+		        transform: scale(1) translate(0, 0);
+	}
+}
+
+@keyframes portrait-deploy {
+	from {
+		transform: scale(0.84) translate(10px, -8px);
+	}
+	to {
+		transform: scale(1) translate(0, 0);
+	}
+}
+
+@media (min-width: 740px) {
+	.home .complete .portrait {
+		width: 128px;
+		margin: 32px 0 12px 16px;
+	}
+}
+
+@media (min-width: 1200px) {
+	.home .complete .portrait {
+		width: 164px;
+		margin: 32px 0 14px 22px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.home .complete .portrait,
+	.sections .section.open .home .complete .portrait {
+		transform: none;
+		-webkit-animation: none;
+		        animation: none;
+		transition: none;
+	}
+}
+
 @media (max-width: 567px) {
 	.main.to.top .sections .section,
 	.main.to.bottom .sections .section {
