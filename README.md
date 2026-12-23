@@ -4,7 +4,7 @@ Version : 1.0.1
 
 NodeAtlas : 3.0.0
 
-**Pour une version internationale de ce README.md, [voir plus bas](#international-version).**
+**For an international version of this README.md, [see below](#international-version).**
 
 
 
